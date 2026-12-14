@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import pytest
 import requests
 import allure
-from task3.data import ENDPOINT_USER, ENDPOINT_REGISTER, MSG_UNAUTHORIZED, MSG_EMAIL_EXISTS
+from data import ENDPOINT_USER, ENDPOINT_REGISTER, MSG_UNAUTHORIZED, MSG_EMAIL_EXISTS
 from helpers import generate_random_string, generate_user_data
 
 @allure.epic("Stellar Burgers API")

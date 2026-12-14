@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 import pytest
 import requests
-from task3.data import ENDPOINT_REGISTER, ENDPOINT_LOGIN, ENDPOINT_USER, ENDPOINT_INGREDIENTS
+from data import ENDPOINT_REGISTER, ENDPOINT_LOGIN, ENDPOINT_USER, ENDPOINT_INGREDIENTS
 from helpers import generate_user_data
 
 

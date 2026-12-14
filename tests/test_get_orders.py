@@ -1,6 +1,6 @@
 import allure
 import requests
-from task3.data import ENDPOINT_ORDERS, MSG_UNAUTHORIZED
+from data import ENDPOINT_ORDERS, MSG_UNAUTHORIZED
 
 
 @allure.epic("Stellar Burgers API")

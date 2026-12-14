@@ -1,6 +1,6 @@
 import allure
 import requests
-from task3.data import ENDPOINT_ORDERS, MSG_NO_INGREDIENTS
+from data import ENDPOINT_ORDERS, MSG_NO_INGREDIENTS
 from helpers import generate_invalid_ingredient_hash
 
 
